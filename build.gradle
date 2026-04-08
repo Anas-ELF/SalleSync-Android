@@ -1,0 +1,12 @@
+// build.gradle (RACINE du projet)
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.1.0'
+        // Plugin Realm pour la base de données locale
+        classpath "io.realm:realm-gradle-plugin:10.18.0"
+    }
+}

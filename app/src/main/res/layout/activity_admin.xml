@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F0F4F8">
+
+    <!-- Barre d'onglets -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <Button
+            android:id="@+id/btnTabBookings"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Réservations"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            android:layout_marginEnd="4dp"/>
+
+        <Button
+            android:id="@+id/btnTabRooms"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Salles"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            android:layout_marginEnd="4dp"/>
+
+        <Button
+            android:id="@+id/btnTabStats"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Statistiques"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"/>
+
+    </LinearLayout>
+
+    <!-- Réservations -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerAdminBookings"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="visible"/>
+
+    <!-- Salles -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerAdminRooms"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"/>
+
+    <!-- Statistiques -->
+    <ScrollView
+        android:id="@+id/scrollStats"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <androidx.cardview.widget.CardView
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="3dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Vue d'ensemble"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#1565C0"
+                        android:layout_marginBottom="12dp"/>
+                    <TextView android:id="@+id/tvStatUsers"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Utilisateurs inscrits : —"
+                        android:textSize="14sp" android:textColor="#37474F"
+                        android:layout_marginBottom="6dp"/>
+                    <TextView android:id="@+id/tvStatRoomsAdmin"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Salles enregistrées : —"
+                        android:textSize="14sp" android:textColor="#37474F"
+                        android:layout_marginBottom="6dp"/>
+                    <TextView android:id="@+id/tvStatTotalBookings"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Réservations totales : —"
+                        android:textSize="14sp" android:textColor="#37474F"
+                        android:layout_marginBottom="6dp"/>
+                    <TextView android:id="@+id/tvStatTodayBookings"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Réservations aujourd'hui : —"
+                        android:textSize="14sp" android:textColor="#37474F"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="3dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Salle la plus réservée"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#1565C0"
+                        android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvStatTopRoom"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="—"
+                        android:textSize="15sp" android:textColor="#37474F"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

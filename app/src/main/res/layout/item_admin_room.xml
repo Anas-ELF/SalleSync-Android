@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Layout d'un élément salle dans la vue admin.
+    Affiche le nom, la capacité, la description et le statut du jour.
+-->
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="3dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Nom de la salle -->
+        <TextView
+            android:id="@+id/tvAdminRoomName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nom de la salle"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/tvAdminRoomDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Description"
+            android:textColor="#455A64"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Capacité -->
+        <TextView
+            android:id="@+id/tvAdminRoomCapacity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Capacité : ?"
+            android:textColor="#607D8B"
+            android:textSize="13sp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Statut du jour (vert = libre, rouge = occupée) -->
+        <TextView
+            android:id="@+id/tvAdminRoomStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Statut"
+            android:textSize="14sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

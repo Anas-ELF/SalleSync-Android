@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Écran d'inscription — même design que le login mais avec accent vert.
+-->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1B5E20"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp"
+        android:paddingBottom="40dp">
+
+        <!-- ===== SECTION HERO ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="48dp"
+            android:paddingBottom="28dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✨"
+                android:textSize="64sp"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SalleSync"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Créez votre espace en quelques secondes"
+                android:textSize="13sp"
+                android:textColor="#A5D6A7"
+                android:gravity="center"/>
+
+        </LinearLayout>
+
+        <!-- ===== CARTE BLANCHE ===== -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="28dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Créer un compte"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#1B5E20"
+                    android:layout_marginBottom="6dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rejoignez SalleSync dès maintenant"
+                    android:textSize="13sp"
+                    android:textColor="#90A4AE"
+                    android:layout_marginBottom="24dp"/>
+
+                <!-- Nom complet -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nom complet"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="#546E7A"
+                    android:layout_marginBottom="6dp"/>
+
+                <EditText
+                    android:id="@+id/editName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Jean Dupont"
+                    android:inputType="textPersonName"
+                    android:background="@drawable/edittext_outline"
+                    android:padding="14dp"
+                    android:textSize="15sp"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Email -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Adresse email"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="#546E7A"
+                    android:layout_marginBottom="6dp"/>
+
+                <EditText
+                    android:id="@+id/editEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="vous@exemple.com"
+                    android:inputType="textEmailAddress"
+                    android:background="@drawable/edittext_outline"
+                    android:padding="14dp"
+                    android:textSize="15sp"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Mot de passe -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mot de passe"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="#546E7A"
+                    android:layout_marginBottom="6dp"/>
+
+                <EditText
+                    android:id="@+id/editPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Minimum 4 caractères"
+                    android:inputType="textPassword"
+                    android:background="@drawable/edittext_outline"
+                    android:padding="14dp"
+                    android:textSize="15sp"
+                    android:layout_marginBottom="28dp"/>
+
+                <!-- Bouton inscription -->
+                <Button
+                    android:id="@+id/btnRegister"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:text="Créer mon compte"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#2E7D32"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Lien connexion -->
+                <TextView
+                    android:id="@+id/tvGoLogin"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Déjà un compte ?  Se connecter"
+                    android:textColor="#2E7D32"
+                    android:textSize="14sp"
+                    android:gravity="center"
+                    android:padding="8dp"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>
